@@ -6,5 +6,5 @@ API 명세서
 
 * [`완료된 API` - 완료된 API](완료된API)
 
-## user
-* [`/auth/signin` - 로그인](로그인)
+## test
+* [`/router/test` - 예시](예시)
