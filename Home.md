@@ -8,4 +8,3 @@ API 명세서
 
 ## user
 * [`/auth/signin` - 로그인](로그인)
-[`/auth/signin` - 로그인](로그인)
