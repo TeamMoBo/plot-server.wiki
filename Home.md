@@ -8,3 +8,12 @@ API 명세서
 
 ## test
 * [`/router/test` - 예시](예시)
+
+### LocAin Server
+#### 주소
+```
+13.125.48.35:5782/
+```
+* 유저페이지
+   * [로그인]()      /user/signin POST
+   * [회원가입]()      /user/signup POST
