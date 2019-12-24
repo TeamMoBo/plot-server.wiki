@@ -17,3 +17,8 @@ API 명세서
 * 유저페이지
    * [로그인](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)      /user/signin POST
    * [회원가입](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      /user/signup POST
+
+* 마이페이지 /mypage GET
+   * [마이페이지 - 내정보](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)      /mypage/info GET
+   * [마이페이지 - 이미지](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      /mypage/profileimg GET
+   * [마이페이지 - 결제]
