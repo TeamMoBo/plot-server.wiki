@@ -22,5 +22,4 @@ API 명세서
 
 * 마이페이지 /mypage GET
    * [마이페이지 - 내정보](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4)      /mypage/info GET
-   * [마이페이지 - 이미지](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      /mypage/profileimg GET
    * [마이페이지 - 결제]
