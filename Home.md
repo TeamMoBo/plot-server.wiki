@@ -29,7 +29,7 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [메인화면] | /main | GET|
+| [메인화면](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80) | /main | GET|
 
 * 영화
 
