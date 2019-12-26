@@ -21,6 +21,11 @@ API 명세서
 | [로그인](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) | /user/signin | POST |
 | [회원가입](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | /user/signup | POST |
 
+* 메인 페이지
+| API | 경로 | METHOD |
+| ------ | ------- | ------ |
+| [메인페이지](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80) | /main | GET |
+
 * 마이페이지
 
 | API | 경로 | METHOD |
