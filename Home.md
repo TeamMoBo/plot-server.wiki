@@ -17,6 +17,7 @@ API 명세서
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
 | [매칭 화면](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%94%EB%A9%B4) | /matching | GET |
+| [채팅 주소 요청](https://github.com/TeamMoBo/mobo-server/wiki/%EC%B1%84%ED%8C%85-%EC%A3%BC%EC%86%8C-%EC%9A%94%EC%B2%AD) | /matching/address | POST |
 
 
 * 마이페이지
