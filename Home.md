@@ -21,6 +21,12 @@ API 명세서
 | [채팅 주소 요청](https://github.com/TeamMoBo/mobo-server/wiki/%EC%B1%84%ED%8C%85-%EC%A3%BC%EC%86%8C-%EC%9A%94%EC%B2%AD) | /matching/address | POST |
 | [매칭 결정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%EA%B2%B0%EC%A0%95) | /matching/decision | POST |
 
+* 결제하기
+
+| API | 경로 | METHOD|
+| ------ | ------- | ------ |
+| [보유쿠폰 보여주기]() | /coupon/own | GET |
+| [보유쿠폰 수정하기() | /coupon/buy | POST |
 
 * 마이페이지
 
