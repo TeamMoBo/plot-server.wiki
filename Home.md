@@ -25,8 +25,8 @@ API 명세서
 
 | API | 경로 | METHOD|
 | ------ | ------- | ------ |
-| [보유쿠폰 보여주기]() | /coupon/own | GET |
-| [보유쿠폰 수정하기() | /coupon/buy | POST |
+| [보유쿠폰 보여주기]() | /coupon | GET |
+| [보유쿠폰 수정하기]() | /coupon/buy | POST |
 
 * 마이페이지
 
