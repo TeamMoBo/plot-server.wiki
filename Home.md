@@ -12,11 +12,12 @@ API 명세서
 | [로그인](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) | /user/signin | POST |
 | [회원가입](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | /user/signup | POST |
 
-* 메인 페이지
+* 매칭 시스템
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [메인페이지](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80) | /main | GET |
+| [매칭 알람 팝업](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%EC%95%8C%EB%9E%8C-%ED%8C%9D%EC%97%85) | /matching | GET |
+
 
 * 마이페이지
 
