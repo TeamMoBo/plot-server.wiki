@@ -23,4 +23,4 @@ API 명세서
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
 | [마이페이지 - 내정보](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4) | /mypage/info | GET|
-| [마이페이지 - 내정보 수정하기](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) | /mypage/change/{userIdx} | PUT |
+| [마이페이지 - 내정보 수정하기](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) | /mypage/info | PUT |
