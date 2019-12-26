@@ -35,4 +35,5 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [영화조회] | /movie | GET|| [영화조회] | /movie | GET|
+| [영화조회] | /movie/:movieStatus | GET|
+| [영화선택] | /movie | POST|
