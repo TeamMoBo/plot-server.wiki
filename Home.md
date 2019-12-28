@@ -29,7 +29,7 @@ API 명세서
 | [마이페이지 - 내정보 텍스트](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4) | /mypage/info/text | GET|
 | [마이페이지 - 내정보 사진](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4) | /mypage/info/photo | GET|
 | [마이페이지 - 내정보 텍스트 수정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0) | /mypage/info/text | PUT |
-| [마이페이지 - 내정보 텍스트 수정]() | /mypage/info/photo | PUT |
+| [마이페이지 - 내정보 사진 수정]() | /mypage/info/photo | PUT |
 
 
 * 충전하기
