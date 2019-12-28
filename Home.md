@@ -9,9 +9,10 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [로그인](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) | /user/signin | POST |
-| [회원가입](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | /user/signup | POST |
-
+| [로그인](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) | /user/postUserSignIn | POST |
+| [회원가입](https://github.com/TeamMoBo/mobo-server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | /user/postUserSignUp| POST |
+| [로그인 테스트케이스]() | /user/testlogin | POST |
+| [회원가입 테스트케이스() | /user/testsignup | POST |
 * 매칭 시스템
 
 | API | 경로 | METHOD |
