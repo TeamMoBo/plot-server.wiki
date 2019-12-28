@@ -2,7 +2,7 @@ Welcome to the mobo-server wiki!
 
 API 명세서
 
-### BASE URL : 13.125.48.35:5556/
+### BASE URL : 13.125.48.35:3000/
 
 
 * 유저페이지
