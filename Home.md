@@ -57,6 +57,6 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [영화조회] | /movie/:movieStatus | GET|
+| [영화조회](https://github.com/TeamMoBo/mobo-server/wiki/%EC%98%81%ED%99%94%EC%A1%B0%ED%9A%8C) | /movie/:movieStatus | GET|
 | [영화선택] | /movie | POST|
 | [영화수정] | /movie | PUT|
