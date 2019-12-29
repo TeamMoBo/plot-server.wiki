@@ -59,3 +59,4 @@ API 명세서
 | ------ | ------- | ------ |
 | [영화조회] | /movie/:movieStatus | GET|
 | [영화선택] | /movie | POST|
+| [영화수정] | /movie | PUT|
