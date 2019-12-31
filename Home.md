@@ -49,7 +49,7 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [메인페이지](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80) | /main | GET|
+| [메인 조회](https://github.com/TeamMoBo/plot-server/wiki/%EB%A9%94%EC%9D%B8-%EC%A1%B0%ED%9A%8C) | /main | GET|
 
 
 * 영화
