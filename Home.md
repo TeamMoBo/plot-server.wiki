@@ -56,6 +56,6 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [영화 조회](https://github.com/TeamMoBo/mobo-server/wiki/%EC%98%81%ED%99%94%EC%A1%B0%ED%9A%8C) | /movie/:movieReleaseStatus | GET|
-| [영화 선택](https://github.com/TeamMoBo/mobo-server/wiki/%EC%98%81%ED%99%94%EC%84%A0%ED%83%9D) | /movie | POST|
-| [영화 수정](https://github.com/TeamMoBo/plot-server/wiki/%EC%98%81%ED%99%94%EC%88%98%EC%A0%95) | /movie | PUT|
+| [영화 조회](https://github.com/TeamMoBo/plot-server/wiki/%EC%98%81%ED%99%94-%EC%A1%B0%ED%9A%8C) | /movie/:movieReleaseStatus | GET|
+| [영화 선택](https://github.com/TeamMoBo/plot-server/wiki/%EC%98%81%ED%99%94-%EC%84%A0%ED%83%9D) | /movie | POST|
+| [영화 수정](https://github.com/TeamMoBo/plot-server/wiki/%EC%98%81%ED%99%94-%EC%88%98%EC%A0%95) | /movie | PUT|
