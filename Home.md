@@ -23,14 +23,16 @@ API 명세서
 
 
 * 자동 매칭 알고리즘 (시연용)
+
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [자동 매칭 실행]() | GET | /matchingAlgorithm | 
+| 자동 매칭 실행 | GET | /matchingAlgorithm | 
 
 * 오늘의 매칭 삭제 (시연용)
+
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| [매칭 삭제]() | DELETE | /matchingAlgorithm | 
+| 매칭 삭제 | DELETE | /matchingAlgorithm | 
 
 * 마이페이지
 
