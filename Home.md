@@ -26,7 +26,7 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| 자동 매칭 실행 | GET | /matching/matchingAlgorithm | 
+| 자동 매칭 실행 | GET | /matching/algorithm | 
 
 * 오늘의 매칭 삭제 (시연용)
 
