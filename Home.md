@@ -32,7 +32,7 @@ API 명세서
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
-| 매칭 삭제 | GET | /matching/deleteAll | 
+| 매칭 삭제 | GET | /matching/deleteall | 
 
 * 마이페이지
 
