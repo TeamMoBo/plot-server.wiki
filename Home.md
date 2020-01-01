@@ -39,7 +39,7 @@ API 명세서
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
 | [마이페이지 - 내정보 조회](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) | /mypage/info | GET |
-| [마이페이지 - 내정보 해시태그 조회](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) | /mypage/info/hashtag | GET |
+| [마이페이지 - 내정보 해시태그 조회](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C) | /mypage/info/hashtag | GET |
 | [마이페이지 - 내정보 텍스트 수정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95(%ED%85%8D%EC%8A%A4%ED%8A%B8)) | /mypage/info | PUT |
 | [마이페이지 - 내정보 사진 수정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95(%EC%82%AC%EC%A7%84)) | /mypage/info/photo | PUT |
 | [마이페이지 - 내정보 해시태그 수정](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EB%82%B4%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) | /mypage/info/hashtag | PUT |
