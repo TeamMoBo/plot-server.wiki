@@ -12,6 +12,7 @@
     - [매칭 확인/취소 요청](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%95%EC%9D%B8-%EC%B7%A8%EC%86%8C-%EC%A0%84%EC%86%A1)
     - [채팅 주소 요청](https://github.com/TeamMoBo/mobo-server/wiki/%EC%B1%84%ED%8C%85-%EC%A3%BC%EC%86%8C-%EC%9A%94%EC%B2%AD)
     - [매칭 결정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%EA%B2%B0%EC%A0%95)
+    - [매칭 이력](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9D%B4%EB%A0%A5)
     - [매칭 페이지 조회](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%A4%EC%B9%AD-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)
 
 ------
