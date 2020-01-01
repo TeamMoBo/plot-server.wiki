@@ -60,7 +60,7 @@ API 명세서
 
 | API | 경로 | METHOD|
 | ------ | ------- | ------ |
-| [보유티켓 감소★](https://github.com/TeamMoBo/mobo-server/wiki/%EB%B3%B4%EC%9C%A0%ED%8B%B0%EC%BC%93-%ED%99%95%EC%9D%B8) | /payment | POST |
+| [보유티켓 감소★](https://github.com/TeamMoBo/plot-server/wiki/%EB%B3%B4%EC%9C%A0%ED%8B%B0%EC%BC%93-%EA%B0%90%EC%86%8C) | /payment | POST |
 
 
 * 메인
