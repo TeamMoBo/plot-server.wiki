@@ -21,6 +21,17 @@ API 명세서
 | [채팅 주소 요청](https://github.com/TeamMoBo/mobo-server/wiki/%EC%B1%84%ED%8C%85-%EC%A3%BC%EC%86%8C-%EC%9A%94%EC%B2%AD) | /matching/address | GET |
 | [매칭 결정](https://github.com/TeamMoBo/mobo-server/wiki/%EB%A7%A4%EC%B9%AD-%EA%B2%B0%EC%A0%95) | /matching/decision | POST |
 
+
+* 자동 매칭 알고리즘 (시연용)
+| API | 경로 | METHOD |
+| ------ | ------- | ------ |
+| [자동 매칭 실행]() | GET | /matchingAlgorithm | 
+
+* 오늘의 매칭 삭제 (시연용)
+| API | 경로 | METHOD |
+| ------ | ------- | ------ |
+| [매칭 삭제]() | DELETE | /matchingAlgorithm | 
+
 * 마이페이지
 
 | API | 경로 | METHOD |
