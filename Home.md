@@ -25,13 +25,13 @@ API 명세서
 | [매칭 이력★](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9D%B4%EB%A0%A5) | /matching/info | GET |
 | [매칭 페이지 조회★](https://github.com/TeamMoBo/plot-server/wiki/%EB%A7%A4%EC%B9%AD-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C) | /matching/info/:matchingIdx | GET |
 
-* 자동 매칭 알고리즘 (시연용)
+* 자동 매칭 알고리즘 (테스트용)
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
 | 자동 매칭 실행★ | GET | /matching/algorithm | 
 
-* 오늘의 매칭 삭제 (시연용)
+* 오늘의 매칭 삭제 (테스트용)
 
 | API | 경로 | METHOD |
 | ------ | ------- | ------ |
